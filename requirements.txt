@@ -2,3 +2,5 @@ transformers
 matplotlib
 seaborn
 python-Levenshtein
+bitsandbytes
+accelerate
