@@ -4,3 +4,5 @@ seaborn
 python-Levenshtein
 bitsandbytes
 accelerate
+datasets
+tdqm
